@@ -216,8 +216,9 @@ connected and OSD_TYPE2 set to 0.
 
 GPIO 82 controls the +10V VTX power output. RELAY2 controls this GPIO by
 default and is configured inverted, so that RELAY2 ON powers the VTX and
-RELAY2 OFF removes power. RELAY2 defaults ON, so the VTX is powered at
-boot. See [Relay Switch](https://ardupilot.org/copter/docs/common-relay.html)
+RELAY2 OFF removes power. RELAY2 defaults OFF and the bootloader holds
+the GPIO high, so the VTX is unpowered from power-up until RELAY2 is
+switched ON. See [Relay Switch](https://ardupilot.org/copter/docs/common-relay.html)
 for how to control it from an RC channel or the ground station.
 
 ## Camera Switch
