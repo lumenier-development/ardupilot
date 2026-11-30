@@ -173,7 +173,7 @@ static constexpr ubx_config_list config_MB_Rover_uart2[] = {
 static constexpr ubx_config_list config_M10[] = {
     { AP::UBXConfigKey::CFG_SIGNAL_BDS_ENA,       0 },
     { AP::UBXConfigKey::CFG_SIGNAL_BDS_B1_ENA,    0 },
-    { AP::UBXConfigKey::CFG_SIGNAL_BDS_B1C_ENA,   0 },
+    { AP::UBXConfigKey::CFG_SIGNAL_BDS_B1C_ENA,   1 },  // kept, so re-enabling Beidou uses B1C
     { AP::UBXConfigKey::CFG_SIGNAL_GLO_ENA,       1 },
     { AP::UBXConfigKey::CFG_SIGNAL_GLO_L1_ENA,    1 },
     { AP::UBXConfigKey::CFG_SIGNAL_QZSS_ENA,      1 },
