@@ -168,14 +168,14 @@ static constexpr ubx_config_list config_MB_Rover_uart2[] = {
 
 /**********************************************************************
  * M10 specific configuration                                        *
- * Use B1C not B1 for Beidou on M10 to allow solid 5Hz,              *
- * disable Glonass, enable QZSS                                      *
+ * disable Beidou, enable Glonass, enable QZSS                       *
  **********************************************************************/
 static constexpr ubx_config_list config_M10[] = {
-    { AP::UBXConfigKey::CFG_SIGNAL_BDS_ENA,       1 },
+    { AP::UBXConfigKey::CFG_SIGNAL_BDS_ENA,       0 },
     { AP::UBXConfigKey::CFG_SIGNAL_BDS_B1_ENA,    0 },
-    { AP::UBXConfigKey::CFG_SIGNAL_BDS_B1C_ENA,   1 },
-    { AP::UBXConfigKey::CFG_SIGNAL_GLO_ENA,       0 },
+    { AP::UBXConfigKey::CFG_SIGNAL_BDS_B1C_ENA,   0 },
+    { AP::UBXConfigKey::CFG_SIGNAL_GLO_ENA,       1 },
+    { AP::UBXConfigKey::CFG_SIGNAL_GLO_L1_ENA,    1 },
     { AP::UBXConfigKey::CFG_SIGNAL_QZSS_ENA,      1 },
     { AP::UBXConfigKey::CFG_SIGNAL_QZSS_L1CA_ENA, 1 },
     { AP::UBXConfigKey::CFG_SIGNAL_QZSS_L1S_ENA,  1 },
